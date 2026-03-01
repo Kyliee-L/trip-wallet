@@ -1,0 +1,109 @@
+/* src/App.css */
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f0f2f5; /* 淺灰色背景，突出中間的卡片 */
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  margin: 0;
+}
+
+.app-container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1); /* 靚靚陰影 */
+  width: 100%;
+  max-width: 450px; /* 模擬手機螢幕闊度 */
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 { margin: 0; color: #2c3e50; font-size: 28px;}
+.header p { color: #7f8c8d; margin-top: 5px; }
+
+/* 預算與進度條區塊 */
+.budget-section {
+  background: #e8f4f8;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.progress-bar-bg {
+  background: #dfe6e9;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+/* 這條 Bar 會靠 React 改變闊度同顏色 */
+.progress-bar-fill {
+  height: 100%;
+  transition: width 0.4s ease, background-color 0.4s ease;
+}
+
+/* 表格設計 */
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-group input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #bdc3c7;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.form-group input:focus { border-color: #3498db; }
+
+.form-group button {
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form-group button:hover { background: #2980b9; }
+
+/* 列表設計 */
+.expense-list { list-style: none; padding: 0; margin: 0; }
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f9f9;
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border-left: 5px solid #3498db; /* 左邊藍色粗線設計 */
+}
+
+.expense-item button {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.expense-item button:hover { background: #c0392b; }
